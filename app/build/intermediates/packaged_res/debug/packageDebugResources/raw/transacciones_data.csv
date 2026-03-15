@@ -1,0 +1,26 @@
+ID_Transaccion,ID_Deudor,Item_Descripcion,Valor_Item
+101,1,Surtido vendido,153000
+102,2,Transporte nuevo movimiento,120000
+103,3,Aguardiente,100000
+104,4,Agua pequeña,7200
+105,4,Intereses,13000
+106,4,Chorizos,7200
+107,4,Agua en bolsa,12000
+108,4,Morcilla (Martha),14000
+109,4,Morcilla (Jaiver),14000
+110,5,Tamales,49000
+111,5,Aporte,14000
+112,6,Tamales,49000
+113,6,Ingredientes morcilla,1500
+114,7,Tamales,49000
+115,8,Chicharron,18000
+116,8,Morcilla,7000
+117,8,Carne,19000
+118,9,Tamales y otros,35000
+119,10,Morcilla,7000
+120,10,Tamales,28000
+121,11,Chicharron,18000
+122,12,Morcilla,14000
+123,13,Morcilla,10000
+124,14,Chorizos,9000
+125,15,Cuota,8500

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <cloud-backup disableIfNoEncryption="true">
+        <include domain="file" path="."/>
+        <exclude domain="sharedpref" path="."/>
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="."/>
+        <include domain="sharedpref" path="."/>
+    </device-transfer>
+</resources>

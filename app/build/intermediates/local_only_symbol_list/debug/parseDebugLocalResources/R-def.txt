@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id etNombreDeudor
+id fabAddDeudor
+id recyclerViewCartera
+id toolbar
+id tvCarteraPendiente
+id tvNombreDeudor
+id tvSaldoCaja
+id tvSaldoPendiente
+id tvTotalActivos
+layout activity_main
+layout dialog_add_deudor
+layout fragment_reporte
+layout item_deudor_card
+mipmap ic_launcher
+mipmap ic_launcher_round
+raw abonos_data
+raw caja_data
+raw deudores_data
+raw transacciones_data
+xml backup_rules
+xml data_extraction_rules
